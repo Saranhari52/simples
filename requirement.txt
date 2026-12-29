@@ -1,0 +1,14 @@
+asgiref==3.11.0
+Django==4.2
+mysqlclient==2.2.7
+pillow==12.1.1
+PyMySQL==1.1.2
+sqlparse==0.5.5
+tzdata==2025.3
+
+# Additions required in requirement.txt for Intelligence Capabilities
+pandas==2.2.0 # Data aggregation, rolling windows, and pivot tables
+numpy==1.26.4 # Numerical operations and array indexing
+scikit-learn==1.4.0 # TF-IDF vectorization and clustering for emerging skills
+statsmodels==0.14.1 # Time-series analysis (ARIMA/SARIMAX modeling)
+prophet==1.1.5 # Robust additive time-series forecasting with holiday effects
